@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+openai
+psycopg2-binary
+sentence-transformers
+pypdf
+langgraph
+numpy
+pytesseract
+pdf2image
